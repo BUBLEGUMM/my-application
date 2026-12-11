@@ -4,23 +4,9 @@
 
     <string name="welcome_message">ברוכים הבאים!</string>
 
-    <string name="click_here">לחץ כאן</string>
 
-    <string name="my_message">להיות ישראלי</string>
-
-    <string name="button_clicked">הכפתור נלחץ</string>
-
-    <string name="reason">בשבילי להיות ישראלי זה לחיות בישראל להנות מהמינהגים הישראלים ולקחת חלק מהחברה הישראלית</string>
-
-    <string name="button_israeli">ללחוץ אם אתה ישראלי</string>
-
-    <string name="user_name">ישראל ישראלי</string>
-    <string name="send_message">שלח הודעה</string>
-    <string name="follow">עקוב</string>
-    <string name="following">במעקב</string>
-    <string name="opening_chat">פותח צ\'אט...</string>
-    <string name="started_following">התחלת לעקוב!</string>
-
-    <string name="guess">guess</string>
+    <string name="guess"></string>
+    <integer name="guessCounter">0</integer>
+    <string name="numGuessed">guess</string>
 
 </resources>
