@@ -5,8 +5,10 @@
     <string name="welcome_message">ברוכים הבאים!</string>
 
 
-    <string name="guess"></string>
     <integer name="guessCounter">0</integer>
     <string name="numGuessed">guess</string>
+    <string name="hint">" "</string>
+    <string name="hotcold">" "</string>
+    <integer name="guess">1</integer>
 
 </resources>
