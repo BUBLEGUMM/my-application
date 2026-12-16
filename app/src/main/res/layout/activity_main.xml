@@ -14,6 +14,7 @@
         android:layout_width="152dp"
         android:layout_height="50dp"
         android:text="confirm guess"
+        android:enabled="false"
 
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -26,7 +27,9 @@
         android:id="@+id/reset"
         android:layout_width="wrap_content"
         android:layout_height="50dp"
-        android:text="start new game"
+        android:text="reset game"
+        android:enabled="false"
+
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -52,6 +55,8 @@
         android:layout_marginEnd="8dp"
         android:text="-10"
         android:textSize="15dp"
+        android:enabled="false"
+
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toStartOf="@+id/minus1"
         app:layout_constraintHorizontal_bias="1.0"
@@ -65,6 +70,8 @@
         android:layout_height="41dp"
         android:text="-1"
         android:textSize="15dp"
+        android:enabled="false"
+
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent"
@@ -77,6 +84,7 @@
         android:layout_marginStart="12dp"
         android:text="+10"
         android:textSize="15dp"
+        android:enabled="false"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toEndOf="@+id/plus1"
         app:layout_constraintTop_toTopOf="parent"
@@ -88,6 +96,8 @@
         android:layout_height="41dp"
         android:text="+1"
         android:textSize="15dp"
+        android:enabled="false"
+
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -140,5 +150,46 @@
         app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/numGuessed" />
+
+    <EditText
+        android:id="@+id/minimum"
+        android:layout_width="126dp"
+        android:layout_height="49dp"
+        android:ems="10"
+        android:hint="enter minimum number"
+        android:inputType="number"
+        android:text="@string/minimum"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/maximum"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.63" />
+
+    <EditText
+        android:id="@+id/maximum"
+        android:layout_width="119dp"
+        android:layout_height="43dp"
+        android:layout_marginStart="260dp"
+        android:ems="10"
+        android:hint="enter maximum number"
+        android:inputType="number"
+        android:text="@string/maximum"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.634" />
+
+    <Button
+        android:id="@+id/startnew"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="3dp"
+        android:text="start game"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/maximum"
+        app:layout_constraintStart_toEndOf="@+id/minimum"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.631" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

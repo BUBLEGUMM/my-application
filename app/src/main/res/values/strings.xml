@@ -9,6 +9,8 @@
     <string name="numGuessed">guess</string>
     <string name="hint">" "</string>
     <string name="hotcold">" "</string>
+    <string name="minimum">""</string>
+    <string name="maximum">""</string>
     <integer name="guess">1</integer>
 
 </resources>
